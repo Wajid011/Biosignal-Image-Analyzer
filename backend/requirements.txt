@@ -1,0 +1,10 @@
+flask
+flask-sqlalchemy
+flask-cors
+pymysql
+pandas
+numpy
+scipy
+opencv-python-headless
+pillow
+python-dotenv
